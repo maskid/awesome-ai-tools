@@ -72,6 +72,7 @@
 |------|-------------|----------|
 | [Perplexity](https://seeai.net/tool/perplexity/) | AI-powered search engine | Research, fact-checking |
 | [Elicit](https://seeai.net/tool/elicit/) | AI research assistant | Academic research |
+| [IdeaHunter](https://ideahunter.today/) | AI startup research tool | Idea validation, micro-SaaS research |
 | [Consensus](https://seeai.net/tool/consensus/) | AI science search | Scientific papers |
 
 ---
